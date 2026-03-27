@@ -1,6 +1,10 @@
 import sys
 import os
+from dotenv import load_dotenv
 from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Initialize the model, assuming the environment has the appropriate API keys set
 # E.g. OPENAI_API_KEY for gpt-4o-mini
